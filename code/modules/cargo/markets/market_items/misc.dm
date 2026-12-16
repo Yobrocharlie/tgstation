@@ -237,10 +237,10 @@
 
 /obj/effect/spawner/random/napad_magazines
 	name = "napad magazines spawner"
+	spawn_loot_count = 3
 	loot = list(
 		/obj/item/ammo_box/magazine/napad,
 	)
-	spawn_loot_count = 3
 
 /obj/effect/spawner/costume/damaged_marine_armor
 	name = "damaged marine armor spawner"
@@ -248,7 +248,6 @@
 		/obj/item/clothing/head/helmet/marine/sulaco,
 		/obj/item/clothing/suit/armor/vest/marine/sulaco,
 	)
-	spawn_loot_count = 2
 
 /obj/effect/spawner/costume/marine_armor
 	name = "marine armor spawner"
@@ -259,7 +258,6 @@
 		/obj/item/clothing/gloves/combat,
 		/obj/item/clothing/shoes/combat/coldres,
 	)
-	spawn_loot_count = 5
 
 /datum/market_item/misc/tac_lite_crate
 	name = "Tactical item (NOT SCAM)"
