@@ -176,18 +176,6 @@
 	stock_max = 20
 	availability_prob = 50
 
-/obj/effect/spawner/random/scam_sword_spawner
-	name = "scam spawner"
-	loot = list(
-		/obj/item/claymore/scamore = 495,
-		/obj/item/claymore = 1,
-		/obj/item/claymore/cutlass = 1,
-		/obj/item/nullrod/claymore/talking/chainsword = 1,
-		/obj/item/claymore/gladius = 1,
-		/obj/item/katana = 1,
-	)
-	spawn_loot_count = 5
-
 /datum/market_item/weapon/claw_hammer//can be combined with 40mm cannon shell for funny
 	name = "Claw Hammer"
 	desc = "A sturdy hammer thats perfect for brutally bashing in the heads of your enemies!"

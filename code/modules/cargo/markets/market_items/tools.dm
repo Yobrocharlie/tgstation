@@ -102,50 +102,10 @@
 	stock_max = 1
 	availability_prob = 25
 
-/obj/effect/spawner/costume/round_ender
-	name = "trtht nke"
-	items = list(
-		/obj/item/clothing/mask/gas/clown_hat,
-		/obj/machinery/nuclearbomb,
-		/obj/item/disk/nuclear,
-		/obj/item/paper/fluff/junkmail_redpill/true,
-		/obj/item/paper/fluff/junkmail_redpill/true,
-		/obj/item/paper/fluff/junkmail_redpill/true,
-		/obj/item/paper/fluff/junkmail_redpill/true,
-		/obj/item/paper/fluff/junkmail_redpill/true,
-	)
-
-/obj/effect/spawner/random/boom_box_fill
-	name = "scam spawner"
-	loot = list(
-		/obj/structure/closet/bombcloset = 100,
-		/obj/item/grenade/clusterbuster/random = 100,
-		/obj/item/grenade/chem_grenade/metalfoam = 100,
-		/obj/effect/spawner/random/entertainment/colorful_grenades = 100,
-		/obj/effect/spawner/random/armory/barrier_grenades = 100,
-		/obj/item/grenade/mirage = 100,
-		/obj/item/grenade/smokebomb = 100,
-		/obj/item/grown/bananapeel/bombanana = 100,
-		/obj/item/grenade/firecracker = 100,
-		/obj/item/sticker/syndicate/bomb = 100,
-		/obj/item/storage/box/firecrackers = 100,
-		/obj/machinery/syndicatebomb/emp = 100,
-		/obj/machinery/syndicatebomb/nukie/empty = 100,
-		/obj/item/grenade/gluon = 50,
-		/obj/item/grenade/frag = 50,
-		/obj/item/grenade/c4 = 50,
-		/obj/item/spear/explosive = 25,
-		/obj/item/bombcore/miniature = 25,
-		/obj/item/grenade/syndieminibomb/concussion = 10,
-		/obj/item/grenade/chem_grenade/holy = 10,
-		/obj/item/storage/backpack/duffelbag/syndie/c4 = 10,
-		/obj/item/pizzabox/bomb/armed = 10,
-		/obj/item/mine/explosive/heavy = 10,
-		/obj/effect/spawner/costume/round_ender = 1,
-	)
-
 /datum/market_item/tool/boom_box/spawn_item(loc, datum/market_purchase/purchase)
 	. = ..()
-	var/obj/structure/closet/crate/wooden = new(loc)
+	var/obj/structure/closet/crate/wooden/C = new(loc)
 	for (var/i = 1 to 10)
 		new /obj/effect/spawner/random/boom_box_fill(loc)
+		new type(C)
+	return C
