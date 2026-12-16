@@ -197,7 +197,7 @@
 	stock_max = 1
 	availability_prob = 50
 
-/datum/market_item/weapon/40mm_cannon_shell//can be combined with claw hammer for funny
+/datum/market_item/weapon/cannon_shell//can be combined with claw hammer for funny
 	name = "40mm Cannon Shell"
 	desc = "Not to be confused with a 40mm grenade, this thing is just laying around we would just be happy if you took it off our hands."
 	item = /obj/item/ammo_casing/mm40
