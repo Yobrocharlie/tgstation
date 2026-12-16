@@ -312,3 +312,33 @@
 	price_max = PAYCHECK_CREW * 10 //The price is also freeform.
 	stock_max = 1
 	availability_prob = 30
+
+/datum/market_item/misc/uranium_nuke_statue//if tg ever gets like any nuclear or hazardeous waste materials, replace this with that.
+	name = "Uranium nuke statue"
+	desc = "We just need to get rid of these as soon as possible, let us throw them at the station and well pay you."
+	item = /obj/structure/statue/uranium/nuke
+	price_min = CARGO_CRATE_VALUE * -0.5
+	price_max = CARGO_CRATE_VALUE * -1
+	stock_min = 8
+	stock_max = 12
+	availability_prob = 20
+
+/datum/market_item/misc/sum_of_human_knowledge
+	name = "The Sum of Human Knowledge"
+	desc = "All knowledge humanity has ever posessed at your fingertips yours for the taking, you just have to give us a singular payment of around two thousand credits."
+	item = /obj/item/modular_computer/laptop/gamer
+	price_min = CARGO_CRATE_VALUE * 9
+	price_max = CARGO_CRATE_VALUE * 11
+	stock_min = 2
+	stock_max = 4
+	availability_prob = 60
+
+/datum/market_item/misc/evil_cult_thing//combine this with a sentience potion for your own constructs! Just hope that the emergency nar nar shuttle is not called otherwise a cult could break out.
+	name = "Occult thing"
+	desc = "We found an empty an abandoned nanotrasen station the other stripped of most valuable things, except this- it was a pain to cage and trap, we dont know what it is, but its gotta be worth something."
+	item = /mob/living/basic/construct/artificer/hostile
+	price_min = CARGO_CRATE_VALUE * 30
+	price_max = CARGO_CRATE_VALUE * 40
+	stock_min = 2
+	stock_max = 4
+	availability_prob = 5

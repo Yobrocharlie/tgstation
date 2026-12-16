@@ -174,7 +174,6 @@
 		/obj/effect/spawner/random/armory/barrier_grenades = 100,
 		/obj/item/grenade/mirage = 100,
 		/obj/item/grenade/smokebomb = 100,
-		/obj/item/grown/bananapeel/bombanana = 100,
 		/obj/item/grenade/firecracker = 100,
 		/obj/item/sticker/syndicate/bomb = 100,
 		/obj/item/storage/box/firecrackers = 100,
