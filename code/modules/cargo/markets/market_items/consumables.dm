@@ -140,3 +140,40 @@
 	price_min = CARGO_CRATE_VALUE * 0.5
 	price_max = CARGO_CRATE_VALUE * 1
 	availability_prob = 15
+
+/obj/effect/spawner/random/edible_food
+	name = "scam spawner"
+	loot = list(
+		/obj/item/food/cake/birthday/energy,
+		/obj/item/food/pizza/arnold,
+		/obj/item/food/sustenance_bar/mint,
+		/obj/item/food/mint,
+		/obj/item/food/sandwich/death,
+		/obj/item/food/grown/berries/death,
+		/mob/living/basic/goose/vomit,
+		/obj/item/storage/box/gum/bubblegum,
+		/obj/item/reagent_containers/cup/bottle/spewium,
+		/obj/item/pizzabox,
+		/obj/item/pizzabox/margherita,
+		/obj/item/pizzabox/meat,
+		/obj/item/pizzabox/mushroom,
+		/obj/item/pizzabox/pineapple,
+		/obj/item/pizzabox/vegetable,
+		/obj/item/pizzabox/bomb/armed,
+		/obj/structure/closet/crate/secure/freezer/pizza,
+		/obj/item/book/granter/action/spell/summon_cheese,
+		/obj/item/gun/magic/wand/pizza,
+		/obj/item/storage/box/donkpockets/donkpocketgondola,
+		/obj/item/food/meat/steak/gondola,
+		/obj/item/food/meat/cutlet/gondola,
+	)
+
+/datum/market_item/consumable/edible_food
+	name = "edible food"
+	desc = "All of food is edible and much liking for fellow human very yum yum."
+	item = /obj/effect/spawner/random/edible_food
+	stock_min = 2
+	stock_max = 4
+	price_min = CARGO_CRATE_VALUE * 0.5
+	price_max = CARGO_CRATE_VALUE * 1
+	availability_prob = 15

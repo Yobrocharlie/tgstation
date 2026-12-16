@@ -204,6 +204,177 @@
 		new type(C)
 	return C
 
+/datum/market_item/misc/pirate_crate
+	name = "Swashbuckler Starter kit"
+	desc = "A random pirate themed thing to start your swashbuckling adventures with taken directly from the source after they tried to \
+	stiff us, dont make the same mistake."
+	price_min = CARGO_CRATE_VALUE * 4
+	price_max = CARGO_CRATE_VALUE * 10
+	item = /obj/effect/spawner/random/blackmarketpirate
+	stock_min = 3
+	stock_max = 10
+	availability_prob = 40
+
+/obj/effect/spawner/random/blackmarketpirate
+	name = "Pirate booty spawner"
+	loot = list(
+		/obj/item/clothing/head/costume/pirate/armored = 10,
+		/obj/item/clothing/shoes/pirate/armored = 10,
+		/obj/item/clothing/suit/costume/pirate/armored = 10,
+		/obj/item/book/granter/crafting_recipe/trash_cannon = 10,
+		/obj/item/claymore/cutlass/old = 10,
+		/obj/item/stack/cannonball/fourteen = 10,
+		/obj/structure/fermenting_barrel/gunpowder = 10,
+		/obj/item/stack/cannonball/emp = 7,
+		/obj/effect/mob_spawn/corpse/human/old_pirate_captain = 5,
+		/obj/effect/mob_spawn/corpse/human/pirate/ranged = 5,
+		/obj/item/stack/cannonball/shellball/seven = 5,
+		/obj/effect/mob_spawn/corpse/human/pirate/ranged/space = 2,
+		/obj/item/claymore/cutlass = 2,
+		/obj/structure/cannon = 2,
+		/obj/item/stack/cannonball/the_big_one = 1,
+	)
+
+/obj/effect/spawner/random/napad_magazines
+	name = "napad magazines spawner"
+	loot = list(
+		/obj/item/ammo_box/magazine/napad,
+	)
+	spawn_loot_count = 3
+
+/obj/effect/spawner/costume/damaged_marine_armor
+	name = "damaged marine armor spawner"
+	loot = list(
+		/obj/item/clothing/head/helmet/marine/sulaco,
+		/obj/item/clothing/suit/armor/vest/marine/sulaco,
+	)
+	spawn_loot_count = 2
+
+/obj/effect/spawner/costume/marine_armor
+	name = "marine armor spawner"
+	loot = list(
+		/obj/item/clothing/head/helmet/marine,
+		/obj/item/clothing/suit/armor/vest/marine,
+		/obj/item/clothing/under/rank/centcom/military,
+		/obj/item/clothing/gloves/combat,
+		/obj/item/clothing/shoes/combat/coldres,
+	)
+	spawn_loot_count = 5
+
+/datum/market_item/misc/tac_lite_crate
+	name = "Tactical item (NOT SCAM)"
+	desc = "A random piece of tactical armor or equipment perfect for those people you with money to spend who want to look intimidating."
+	price_min = CARGO_CRATE_VALUE * 5
+	price_max = CARGO_CRATE_VALUE * 30
+	item = /obj/effect/spawner/random/blackmarkettacticallite
+	stock_min = 5
+	stock_max = 10
+	availability_prob = 30
+
+/obj/effect/spawner/random/blackmarkettacticallite
+	name = "Tactical item spawner"
+	loot = list(
+		/obj/item/storage/medkit/tactical_lite = 10,
+		/obj/structure/chair/office/tactical = 10,
+		/obj/effect/spawner/costume/damaged_marine_armor = 10,
+		/obj/item/clothing/under/rank/centcom/military = 10,
+		/obj/item/toy/sword = 10,
+		/obj/item/shield/improvised = 10,
+		/obj/item/gun/ballistic/shotgun/riot = 10,
+		/obj/effect/spawner/random/armory/buckshot/sketchy = 10,
+	)
+
+/datum/market_item/misc/tac_crate
+	name = "Tactical item (NOT SCAM)"
+	desc = "A random piece of tactical armor or equipment perfect for those people you with money to spend who want to look intimidating."
+	price_min = CARGO_CRATE_VALUE * 5
+	price_max = CARGO_CRATE_VALUE * 30
+	item = /obj/effect/spawner/random/blackmarkettactical
+	stock_min = 5
+	stock_max = 10
+	availability_prob = 2
+
+/obj/effect/spawner/random/blackmarkettactical
+	name = "Tactical item spawner"
+	loot = list(
+		/obj/item/storage/medkit/tactical/premium = 10,
+		/obj/effect/spawner/costume/marine_armor = 10,
+		/obj/item/knife/combat = 10,
+		/obj/item/shield/ballistic = 10,
+		/obj/item/gun/ballistic/automatic/napad = 10,
+		/obj/effect/spawner/random/napad_magazines = 10,
+	)
+
+/obj/effect/spawner/random/scam_spawner
+	name = "scam spawner"
+	loot = list(
+		/obj/item/stack/spacecash/c50 = 99,
+		/obj/effect/spawner/random/nt_prince_ransom = 1,
+	)
+
+/obj/effect/spawner/random/nt_prince_ransom
+	name = "Princes ransom"
+	loot = list(
+		/obj/item/stack/spacecash/c10000,
+	)
+	spawn_loot_count = 5
+
+/datum/market_item/misc/free_money
+	name = "Small loan needed!"
+	desc = "Hello friend my name is johneethan and I am a Nanotrasen prince, I hav one hundred tousand credit in my bank acount but I need one \
+	one tousand credits to acess my acount if you loan me the cedits I wil give you fifty tousand credits in turn."
+	price_min = CARGO_CRATE_VALUE * 5
+	price_max = CARGO_CRATE_VALUE * 5
+	item = /obj/effect/spawner/random/scam_spawner
+	stock_min = 1
+	stock_max = 1
+	availability_prob = 75
+
+/datum/market_item/misc/galatron_prize
+	name = "Galatron Prize!"
+	desc = "Now you too can be hated by everyone!."
+	price_min = CARGO_CRATE_VALUE * 10
+	price_max = CARGO_CRATE_VALUE * 20
+	item = /obj/effect/spawner/random/galatron_prize
+	stock_min = 3
+	stock_max = 10
+	availability_prob = 20
+
+/obj/effect/spawner/random/galatron_prize
+	name = "Galatron loot spawner"
+	loot = list(
+		/obj/item/stack/rods/fifty,
+		/obj/item/stack/sheet/bluespace_crystal/fifty,
+		/obj/item/stack/sheet/cardboard/fifty,
+		/obj/item/stack/sheet/glass/fifty,
+		/obj/item/stack/sheet/hauntium/fifty,
+		/obj/item/stack/sheet/iron/fifty,
+		/obj/item/stack/sheet/meat/fifty,
+		/obj/item/stack/sheet/mineral/bamboo/fifty,
+		/obj/item/stack/sheet/mineral/diamond/fifty,
+		/obj/item/stack/sheet/mineral/gold/fifty,
+		/obj/item/stack/sheet/mineral/plasma/fifty,
+		/obj/item/stack/sheet/mineral/silver/fifty,
+		/obj/item/stack/sheet/mineral/titanium/fifty,
+		/obj/item/stack/sheet/mineral/uranium/fifty,
+		/obj/item/stack/sheet/pizza/fifty,
+		/obj/item/stack/sheet/plasmarglass/fifty,
+		/obj/item/stack/sheet/plasteel/fifty,
+		/obj/item/stack/sheet/plastic/fifty,
+		/obj/item/stack/sheet/plastitaniumglass/fifty,
+		/obj/item/stack/sheet/rglass/fifty,
+		/obj/item/stack/sheet/runed_metal/fifty,
+		/obj/item/stack/sheet/titaniumglass/fifty,
+		/obj/item/stack/sheet/mineral/mythril{amount = 50},
+		/obj/item/stack/sheet/mineral/runite{amount = 50},
+		/obj/item/stack/sheet/mineral/metal_hydrogen{amount = 50},
+		/obj/item/stack/sheet/mineral/adamantine{amount = 50},
+		/obj/item/stack/sheet/mineral/abductor{amount = 50},
+		/obj/item/stack/sheet/mineral/coal{amount = 50},
+		/obj/item/stack/sheet/cloth{amount = 50},
+		/obj/item/stack/sheet/bronze{amount = 50},
+	)
+
 /datum/market_item/misc/self_surgery_skillchip
 	name = /obj/item/skillchip/self_surgery::name
 	desc = "Man, the insurance companies HATE this one. Damn fat-cats can't stand the idea of people treating their own illnesses - \

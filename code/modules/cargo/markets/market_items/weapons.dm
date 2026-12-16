@@ -163,3 +163,45 @@
 	price_max = CARGO_CRATE_VALUE * 3
 	stock_max = 1
 	availability_prob = 30
+
+/datum/market_item/weapon/scam_sword
+	name = "Fine hand crafted sword"
+	desc = "Me and my ashkin wife have been hand crafting these swords for decades and now its time for us to retire after an amazing career \
+	we thank all of our consistent customers out there and we hope you enjoy these final pieces as we clean out our shop and retire we are selling \
+	them in bulk to get rid of things quickly, get them while they are in stock!"
+	item = /obj/effect/spawner/random/scam_sword_spawner
+	price_min = CARGO_CRATE_VALUE * 2
+	price_max = CARGO_CRATE_VALUE * 5
+	stock_min = 5
+	stock_max = 20
+	availability_prob = 50
+
+/obj/effect/spawner/random/scam_sword_spawner
+	name = "scam spawner"
+	loot = list(
+		/obj/item/claymore/scamore = 495,
+		/obj/item/claymore = 1,
+		/obj/item/claymore/cutlass = 1,
+		/obj/item/nullrod/claymore/talking/chainsword = 1,
+		/obj/item/claymore/gladius = 1,
+		/obj/item/katana = 1,
+	)
+	spawn_loot_count = 5
+
+/datum/market_item/weapon/claw_hammer//can be combined with 40mm cannon shell for funny
+	name = "Claw Hammer"
+	desc = "A sturdy hammer thats perfect for brutally bashing in the heads of your enemies!"
+	item = /obj/item/crowbar/hammer
+	price_min = CARGO_CRATE_VALUE
+	price_max = CARGO_CRATE_VALUE * 1.5
+	stock_max = 1
+	availability_prob = 50
+
+/datum/market_item/weapon/40mm_cannon_shell//can be combined with claw hammer for funny
+	name = "40mm Cannon Shell"
+	desc = "Not to be confused with a 40mm grenade, this thing is just laying around we would just be happy if you took it off our hands."
+	item = /obj/item/ammo_casing/mm40
+	price_min = CARGO_CRATE_VALUE
+	price_max = CARGO_CRATE_VALUE * 2
+	stock_max = 1
+	availability_prob = 50
